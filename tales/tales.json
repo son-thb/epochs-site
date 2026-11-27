@@ -12,7 +12,8 @@
     "en": "The First Frost",
     "es": "La primera helada",
     "vi": "Sương giá đầu mùa",
-    "ko": "첫서리"
+    "ko": "첫서리",
+    "fr": "La première gelée"
    },
    "lines": {
     "en": [
@@ -38,6 +39,12 @@
      "발밑에서 풀이 바스락거렸고, 불가의 통나무에는 얼음이 덮여 있었다.",
      "어린 아마는 입김을 후 하고 내뿜고는 그것을 보며 웃었다.",
      "우리는 불을 높이 피우며 추운 계절이 왔음을 알았다."
+    ],
+    "fr": [
+     "À notre réveil, la vallée était blanche.",
+     "L’herbe craquait sous nos pieds, et la bûche près du feu s’était couverte de glace.",
+     "La petite Ama souffla dans l’air et rit en voyant son haleine.",
+     "Nous ravivâmes le feu et comprîmes que les mois froids étaient arrivés."
     ]
    }
   },
@@ -53,7 +60,8 @@
     "en": "Filling the Stores",
     "es": "Llenando las reservas",
     "vi": "Tích trữ lương thực",
-    "ko": "겨울 양식 채우기"
+    "ko": "겨울 양식 채우기",
+    "fr": "Faire les réserves"
    },
    "lines": {
     "en": [
@@ -79,6 +87,12 @@
      "개암과 붉은 열매와 마지막 곡식이 돌로 쌓은 저장 구덩이에 차곡차곡 들어갔다.",
      "늙은 네사는 바구니를 두 번 세어 보고는 충분하다고 말했다.",
      "문 위에 걸린 말린 물고기가 바람에 흔들렸다."
+    ],
+    "fr": [
+     "La neige arriva tôt, alors chacun porta ce qu’il pouvait.",
+     "Les noisettes, les baies rouges et le dernier grain furent déposés dans la fosse de pierre.",
+     "La vieille Nesa compta les paniers deux fois et dit que cela suffirait.",
+     "Au-dessus de la porte, les poissons séchés se balançaient dans le vent."
     ]
    }
   },
@@ -94,7 +108,8 @@
     "en": "Tracks in the Snow",
     "es": "Huellas en la nieve",
     "vi": "Dấu chân trên tuyết",
-    "ko": "눈 위의 발자국"
+    "ko": "눈 위의 발자국",
+    "fr": "Traces dans la neige"
    },
    "lines": {
     "en": [
@@ -120,6 +135,12 @@
      "타모와 그의 누이는 자작나무 사이에서 길게 이어진 발굽 자국을 발견했다.",
      "둘은 말 한마디 나누지 않고 아침 내내 그 자국을 따라갔다.",
      "숲 가장자리에는 사슴이 기다리듯 서 있었고, 사냥꾼들은 숨을 죽였다."
+    ],
+    "fr": [
+     "La neige fraîche dit la vérité sur ceux qui sont passés dans la nuit.",
+     "Tamo et sa sœur trouvèrent une suite d’empreintes de sabots parmi les bouleaux.",
+     "Ils les suivirent toute la matinée, sans échanger un mot.",
+     "À la lisière du bois, le cerf attendait, et les chasseurs retinrent leur souffle."
     ]
    }
   },
@@ -135,7 +156,8 @@
     "en": "The Storyteller's Fire",
     "es": "El fuego de la narradora",
     "vi": "Bếp lửa của người kể chuyện",
-    "ko": "이야기꾼의 불"
+    "ko": "이야기꾼의 불",
+    "fr": "Le feu de la conteuse"
    },
    "lines": {
     "en": [
@@ -161,6 +183,12 @@
      "우리는 무릎에 모피를 덮고 불가에 옹기종기 앉았다.",
      "이루 할머니는 강이 바닥까지 얼어붙었던 해의 이야기를 들려주었다.",
      "아이들이 다시 들려 달라고 하자 할머니는 이야기를 다시 들려주었다."
+    ],
+    "fr": [
+     "Les nuits étaient longues à présent, et personne ne voulait se coucher tôt.",
+     "Nous nous assîmes tout près du feu, des fourrures sur les genoux.",
+     "Grand-mère Iru raconta l’année où la rivière avait gelé jusqu’au fond.",
+     "Les enfants lui demandèrent de recommencer, et elle raconta l’histoire encore une fois."
     ]
    }
   },
@@ -176,7 +204,8 @@
     "en": "The Frozen River",
     "es": "El río congelado",
     "vi": "Dòng sông đóng băng",
-    "ko": "얼어붙은 강"
+    "ko": "얼어붙은 강",
+    "fr": "La rivière gelée"
    },
    "lines": {
     "en": [
@@ -202,6 +231,12 @@
      "아침이 되자 우리는 얼음에 구멍을 뚫고 어두운 물속에 뼈 낚시바늘을 드리웠다.",
      "물고기들이 차가운 은빛을 띠며 하나둘 올라왔다.",
      "어린 케프는 어머니가 부르실 때까지 배를 깔고 얼음 위를 미끄러져 다녔다."
+    ],
+    "fr": [
+     "La rivière cessa de couler pendant la nuit.",
+     "Au matin, nous avions percé un trou dans la glace et plongé nos hameçons en os dans l’eau sombre.",
+     "Les poissons remontèrent, argentés et froids, l’un après l’autre.",
+     "Le petit Kef glissa sur le ventre à travers la glace jusqu’à ce que sa mère le rappelle."
     ]
    }
   },
@@ -217,7 +252,8 @@
     "en": "The Warm Kiln",
     "es": "El cálido horno",
     "vi": "Lò nung ấm áp",
-    "ko": "따뜻한 가마"
+    "ko": "따뜻한 가마",
+    "fr": "La chaleur du four"
    },
    "lines": {
     "en": [
@@ -243,6 +279,12 @@
      "이웃들은 차가운 손을 녹이러 들렀다가 남아서 이야기를 나누었다.",
      "도공은 불기운이 아직 남아 따뜻한 항아리들을 꺼냈다.",
      "당나귀조차 가마에 다가갈 수 있는 만큼 가까이 서 있었다."
+    ],
+    "fr": [
+     "La neige couvrait les murs de la cour des potiers, mais le four restait chaud.",
+     "Les voisins passaient, les mains froides, et restaient pour bavarder.",
+     "Le potier sortit des jarres encore chaudes du feu.",
+     "Même l’âne se tenait aussi près du four qu’il osait."
     ]
    }
   },
@@ -258,7 +300,8 @@
     "en": "Over the Pass",
     "es": "Al otro lado del paso",
     "vi": "Qua đèo",
-    "ko": "고개를 넘어"
+    "ko": "고개를 넘어",
+    "fr": "Par-delà le col"
    },
    "lines": {
     "en": [
@@ -284,6 +327,12 @@
      "해 질 무렵 당나귀들이 줄지어 산길을 내려왔다.",
      "당나귀들의 짐에는 구리가 가득해 무거웠고, 턱수염은 서리로 하얗게 변해 있었다.",
      "우리는 문을 열고 수프를 다시 불에 올렸다."
+    ],
+    "fr": [
+     "Les marchands étaient en retard, et nous craignions que la neige ait fermé le col.",
+     "Au crépuscule, une file d’ânes descendit le sentier de montagne.",
+     "Leurs charges étaient lourdes de cuivre et leurs barbes blanches de givre.",
+     "Nous ouvrîmes la porte et remîmes la soupe sur le feu."
     ]
    }
   },
@@ -299,7 +348,8 @@
     "en": "Weaving by Lamplight",
     "es": "Tejiendo a la luz de las lámparas",
     "vi": "Dệt vải bên ánh đèn",
-    "ko": "등불 아래의 직조"
+    "ko": "등불 아래의 직조",
+    "fr": "Tisser à la lumière des lampes"
    },
    "lines": {
     "en": [
@@ -325,6 +375,12 @@
      "여인들이 베를 짜는 동안 날마다 저녁이면 진흙 등잔에 불이 타올랐다.",
      "붉은 실 다음에 파란 실, 그리고 다시 붉은 실을 한 줄 한 줄 엮었다.",
      "봄이 오면 집 안의 아이들 모두에게 망토가 생길 터였다."
+    ],
+    "fr": [
+     "Quand les champs dormaient, les métiers à tisser s’éveillaient.",
+     "Chaque soir, les lampes d’argile brûlaient tandis que les femmes tissaient.",
+     "Du fil rouge, puis du bleu, puis de nouveau du rouge, rang après rang.",
+     "Au printemps, il y aurait des manteaux pour tous les enfants de la maison."
     ]
    }
   },
@@ -340,7 +396,8 @@
     "en": "First Snow at the Market",
     "es": "La primera nieve en el mercado",
     "vi": "Tuyết đầu mùa ở chợ",
-    "ko": "장터의 첫눈"
+    "ko": "장터의 첫눈",
+    "fr": "Première neige au marché"
    },
    "lines": {
     "en": [
@@ -366,6 +423,12 @@
      "상인들은 차양을 팽팽히 당겨 매고 계속해서 물건값을 외쳤다.",
      "아이들은 혀를 내밀어 눈송이를 받으며 가판대 사이를 뛰어다녔다.",
      "눈이 오든 말든 저울은 쉴 새 없이 움직였다."
+    ],
+    "fr": [
+     "Les premiers flocons tombèrent le jour du marché.",
+     "Les marchands tendirent leurs auvents et continuèrent à crier leurs prix.",
+     "Les enfants couraient entre les étals, la langue tendue pour attraper les flocons.",
+     "Les balances ne s’arrêtèrent jamais, neige ou pas neige."
     ]
    }
   },
@@ -381,7 +444,8 @@
     "en": "Counting the Granary",
     "es": "La cuenta del granero",
     "vi": "Kiểm đếm kho lương",
-    "ko": "곡물 창고의 셈"
+    "ko": "곡물 창고의 셈",
+    "fr": "Le compte du grenier"
    },
    "lines": {
     "en": [
@@ -407,6 +471,12 @@
      "그는 자루가 하나씩 들어올 때마다 점토판에 표시를 눌러 새겼다.",
      "셈을 마친 그는 그 숫자를 큰 소리로 읽었다.",
      "그것은 우리 마을에서 이제껏 들어 본 가장 큰 숫자였다."
+    ],
+    "fr": [
+     "Avant le cœur de l’hiver, le scribe compta chaque jarre.",
+     "Il grava une marque dans la tablette d’argile pour chaque sac qu’on rentrait.",
+     "Quand il eut fini, il lut le nombre à voix haute.",
+     "C’était le plus grand nombre que notre ville ait jamais entendu."
     ]
    }
   },
@@ -422,7 +492,8 @@
     "en": "The Smith in Winter",
     "es": "El herrero en invierno",
     "vi": "Người thợ rèn giữa mùa đông",
-    "ko": "겨울의 대장장이"
+    "ko": "겨울의 대장장이",
+    "fr": "Le forgeron en hiver"
    },
    "lines": {
     "en": [
@@ -448,6 +519,12 @@
      "대장장이가 벌겋게 달아오른 쇠를 두드리는 동안 그의 견습생은 풀무질을 했다.",
      "불꽃이 차가운 바깥으로 튀어나가 눈 속에서 사그라졌다.",
      "그날 거리의 절반이나 되는 사람들이 저마다 핑계를 대며 그의 문 곁에 서 있었다."
+    ],
+    "fr": [
+     "De la neige sur le toit, du feu dans la forge.",
+     "Le forgeron battait le fer rougeoyant tandis que son apprenti actionnait le soufflet.",
+     "Des étincelles jaillissaient dans le froid et s’éteignaient dans la neige.",
+     "Ce jour-là, la moitié de la rue trouva une raison de se tenir près de sa porte."
     ]
    }
   },
@@ -463,7 +540,8 @@
     "en": "The Lighthouse in the Storm",
     "es": "El faro en la tormenta",
     "vi": "Ngọn hải đăng trong bão",
-    "ko": "폭풍 속의 등대"
+    "ko": "폭풍 속의 등대",
+    "fr": "Le phare dans la tempête"
    },
    "lines": {
     "en": [
@@ -489,6 +567,12 @@
      "등대지기는 탑에 올라 밤새 큰 불에 땔감을 넣었다.",
      "자정 가까이 파도 사이로 돛 하나가 나타나 불빛을 향해 다가왔다.",
      "아침에 선원들은 그에게 자신들의 가장 좋은 포도주 한 항아리를 가져다주었다."
+    ],
+    "fr": [
+     "La tempête vint de la mer à midi et s’aggrava à la tombée de la nuit.",
+     "Le gardien monta dans la tour et alimenta le grand feu toute la nuit.",
+     "Vers minuit, une voile apparut entre les vagues, se dirigeant vers la lumière.",
+     "Au matin, les marins lui apportèrent une jarre de leur meilleur vin."
     ]
    }
   },
@@ -504,7 +588,8 @@
     "en": "Scribes by the Brazier",
     "es": "Escribas junto al brasero",
     "vi": "Những người chép sách bên lò than",
-    "ko": "화로 곁의 서기관들"
+    "ko": "화로 곁의 서기관들",
+    "fr": "Les scribes près du brasero"
    },
    "lines": {
     "en": [
@@ -530,6 +615,12 @@
      "서기관들은 책상을 화로 가까이 옮기고 계속 글을 썼다.",
      "몇 줄을 쓸 때마다 누군가 손을 멈추고 손가락에 입김을 불었다.",
      "아무도 그만하자고 하지 않았다. 두루마리가 저절로 베껴질 리는 없었다."
+    ],
+    "fr": [
+     "Le givre couvrait les fenêtres de la bibliothèque.",
+     "Les scribes rapprochèrent leurs pupitres du brasero et continuèrent à écrire.",
+     "Toutes les quelques lignes, l’un d’eux s’arrêtait pour souffler sur ses doigts.",
+     "Personne ne proposa de s’arrêter. Les rouleaux ne se copieraient pas tout seuls."
     ]
    }
   },
@@ -545,7 +636,8 @@
     "en": "The Ploughs Wait",
     "es": "Los arados esperan",
     "vi": "Những chiếc cày đợi mùa xuân",
-    "ko": "기다리는 쟁기"
+    "ko": "기다리는 쟁기",
+    "fr": "Les charrues attendent"
    },
    "lines": {
     "en": [
@@ -571,6 +663,12 @@
      "헛간에서 농부와 그의 아들은 쇠로 만든 쟁기날에 하나씩 기름을 발랐다.",
      "외양간의 소들은 천천히 되새김질하며 그 모습을 지켜보았다.",
      "봄은 아직 멀었지만 쟁기들은 준비될 터였다."
+    ],
+    "fr": [
+     "Les champs étaient blancs et silencieux.",
+     "Dans la grange, le paysan et son fils huilèrent les socs de fer un par un.",
+     "Les bœufs les regardaient depuis leur stalle, en mâchant lentement.",
+     "Le printemps était encore loin, mais les charrues seraient prêtes."
     ]
    }
   },
@@ -586,7 +684,8 @@
     "en": "The Winter Feast",
     "es": "La fiesta de invierno",
     "vi": "Bữa tiệc mùa đông",
-    "ko": "겨울 잔치"
+    "ko": "겨울 잔치",
+    "fr": "La fête d’hiver"
    },
    "lines": {
     "en": [
@@ -612,6 +711,12 @@
      "긴 상마다 빵과 무화과와 따뜻한 포도주가 가득 놓였다.",
      "친구들은 서로에게 양초와 작은 진흙 인형을 선물했다.",
      "그날 밤만은 행정관이 직접 음식을 날랐다."
+    ],
+    "fr": [
+     "Pour la fête d’hiver, nous suspendîmes des guirlandes de verdure entre les colonnes du forum.",
+     "De longues tables se remplirent de pain, de figues et de vin chaud.",
+     "Les amis s’offrirent des bougies et de petites figurines d’argile.",
+     "Le temps d’une soirée, le magistrat servit lui-même le repas."
     ]
    }
   },
@@ -627,7 +732,8 @@
     "en": "Steam from the Baths",
     "es": "El vapor de los baños",
     "vi": "Hơi nước từ nhà tắm",
-    "ko": "목욕탕의 김"
+    "ko": "목욕탕의 김",
+    "fr": "La vapeur des bains"
    },
    "lines": {
     "en": [
@@ -653,6 +759,12 @@
      "기둥으로 둘러싸인 안쪽에서는 따뜻한 탕이 솥처럼 김을 내뿜었다.",
      "사람들은 아마포를 두르고 앉아 그날의 소식을 나누었다.",
      "그런 날씨에는 아무도 서둘러 집에 가지 않았다."
+    ],
+    "fr": [
+     "La neige tombait sur le toit des bains et fondait avant de s’y poser.",
+     "À l’intérieur de la colonnade, le bassin chaud fumait comme une marmite.",
+     "Les gens étaient assis, enveloppés de lin, et échangeaient les nouvelles du jour.",
+     "Par un temps pareil, personne ne se pressait de rentrer."
     ]
    }
   },
@@ -668,7 +780,8 @@
     "en": "The Last Olive Oil",
     "es": "El último aceite de oliva",
     "vi": "Mẻ dầu ô liu cuối cùng",
-    "ko": "마지막 올리브 기름"
+    "ko": "마지막 올리브 기름",
+    "fr": "La dernière huile d’olive"
    },
    "lines": {
     "en": [
@@ -694,6 +807,12 @@
      "커다란 맷돌이 돌아가자 황금빛 기름이 항아리들에 흘러들었다.",
      "한 소년이 처음 나온 기름 몇 방울에 빵을 찍어 먹고는 활짝 웃었다.",
      "밖에서는 잎을 떨군 올리브 숲에 눈이 내려 쌓였다."
+    ],
+    "fr": [
+     "Les dernières olives de l’année arrivèrent, noires et brillantes.",
+     "La grande meule de pierre tourna jusqu’à ce que l’huile coule, dorée, dans les amphores.",
+     "Un garçon trempa son pain dans les premières gouttes et sourit de toutes ses dents.",
+     "Dehors, la neige se posa sur l’oliveraie dépouillée."
     ]
    }
   },
@@ -709,7 +828,8 @@
     "en": "A Play by Torchlight",
     "es": "Una obra a la luz de las antorchas",
     "vi": "Vở kịch dưới ánh đuốc",
-    "ko": "횃불 아래의 연극"
+    "ko": "횃불 아래의 연극",
+    "fr": "Une pièce à la lueur des torches"
    },
    "lines": {
     "en": [
@@ -735,6 +855,12 @@
      "우리는 가장 두꺼운 망토를 걸치고 돌 좌석에 앉았고, 통로를 따라 횃불이 타올랐다.",
      "가면을 쓴 왕이 얼굴부터 넘어지자 극장 전체가 웃음을 터뜨렸다.",
      "마지막 장면이 펼쳐지는 동안 눈이 내리기 시작했지만 아무도 자리를 뜨지 않았다."
+    ],
+    "fr": [
+     "Les acteurs refusaient d’annuler, qu’il fasse froid ou non.",
+     "Nous nous assîmes sur les gradins de pierre, dans nos manteaux les plus épais, et les torches brûlaient le long des allées.",
+     "Quand le roi masqué tomba la face contre terre, tout le théâtre éclata de rire.",
+     "La neige commença à tomber pendant la dernière scène, et personne ne partit."
     ]
    }
   },
@@ -750,7 +876,8 @@
     "en": "The Scriptorium",
     "es": "El escritorio de la abadía",
     "vi": "Phòng chép sách",
-    "ko": "수도원의 필사실"
+    "ko": "수도원의 필사실",
+    "fr": "Le scriptorium"
    },
    "lines": {
     "en": [
@@ -776,6 +903,12 @@
      "알도 수사는 가장 가는 붓으로 글자 하나를 금빛과 푸른빛으로 천천히 그렸다.",
      "난로에서는 가벼운 소리가 났고 수도원의 고양이가 그 곁에서 잠들었다.",
      "창밖 회랑에는 눈이 깊이 쌓여 있었다."
+    ],
+    "fr": [
+     "À l’abbaye, l’hiver était la saison des livres.",
+     "Frère Aldo peignit une lettre en or et en bleu, lentement, avec le plus fin des pinceaux.",
+     "Le poêle crépitait doucement et le chat de l’abbaye dormait à côté.",
+     "De l’autre côté de la fenêtre, le cloître était enseveli sous la neige."
     ]
    }
   },
@@ -791,7 +924,8 @@
     "en": "Mead in the Longhouse",
     "es": "Hidromiel en la casa comunal",
     "vi": "Rượu mật ong trong nhà dài",
-    "ko": "긴 집의 벌꿀술"
+    "ko": "긴 집의 벌꿀술",
+    "fr": "L’hydromel dans la maison longue"
    },
    "lines": {
     "en": [
@@ -817,6 +951,12 @@
      "홀 한가운데를 따라 불이 타올랐고, 뿔잔에 담긴 벌꿀술이 사람들 사이를 돌았다.",
      "시그룬은 손가락이 아플 때까지 리라를 연주했다.",
      "개들과 아이들은 한데 뒤엉켜 잠이 들었다."
+    ],
+    "fr": [
+     "Ce soir-là, tout le village tenait dans la maison longue.",
+     "Le feu s’étirait au milieu de la salle, et les cornes d’hydromel passaient de main en main.",
+     "Sigrun joua de la lyre jusqu’à avoir mal aux doigts.",
+     "Les chiens et les enfants s’endormirent tous ensemble, en un seul tas."
     ]
    }
   },
@@ -832,7 +972,8 @@
     "en": "The Solstice Fires",
     "es": "Las hogueras del solsticio",
     "vi": "Những ngọn lửa đêm chí",
-    "ko": "동지의 불길"
+    "ko": "동지의 불길",
+    "fr": "Les feux du solstice"
    },
    "lines": {
     "en": [
@@ -858,6 +999,12 @@
      "우리는 횃불을 들고 언덕을 올랐고, 빛의 행렬이 눈밭을 굽이굽이 지났다.",
      "우리는 꼭대기에서 해를 다시 불러오려고 큰 불을 피웠다.",
      "내일부터는 낮이 하루하루 조금씩 길어질 터였다."
+    ],
+    "fr": [
+     "C’était la nuit la plus longue de l’année.",
+     "Nous gravîmes la colline avec des torches, une file de lumière serpentant dans la neige.",
+     "Au sommet, nous allumâmes le grand feu pour rappeler le soleil.",
+     "Dès le lendemain, chaque jour serait un peu plus long."
     ]
    }
   },
@@ -873,7 +1020,8 @@
     "en": "Pilgrims at the Gate",
     "es": "Peregrinos en la puerta",
     "vi": "Những người hành hương trước cổng",
-    "ko": "문 앞의 순례자들"
+    "ko": "문 앞의 순례자들",
+    "fr": "Des pèlerins à la porte"
    },
    "lines": {
     "en": [
@@ -899,6 +1047,12 @@
      "그들은 열하루를 걸어왔다.",
      "오도 수사는 등불을 들고 미소를 지으며 문을 열었다.",
      "그들이 장화를 벗기도 전에 식탁에는 빵이 놓이고 불 위에는 수프가 끓었다."
+    ],
+    "fr": [
+     "Les pèlerins surgirent de la neige au crépuscule, appuyés sur leurs bâtons.",
+     "Ils avaient marché pendant onze jours.",
+     "Frère Odo ouvrit la porte, une lanterne à la main et le sourire aux lèvres.",
+     "Avant même qu’ils aient ôté leurs bottes, il y avait du pain sur la table et de la soupe sur le feu."
     ]
    }
   },
@@ -914,7 +1068,8 @@
     "en": "Gathering Greenery",
     "es": "En busca de ramas verdes",
     "vi": "Hái cành lá xanh",
-    "ko": "푸른 가지 모으기"
+    "ko": "푸른 가지 모으기",
+    "fr": "La cueillette des feuillages"
    },
    "lines": {
     "en": [
@@ -940,6 +1095,12 @@
      "붉은 열매가 달린 호랑가시나무와 오래된 참나무에서 자란 담쟁이, 싱싱한 소나무 가지를 모았다.",
      "미라는 바구니를 채우고 나서 두건까지 채웠다.",
      "돌아오는 썰매가 너무 무거워 우리 중 둘이 끌어야 했다."
+    ],
+    "fr": [
+     "Avant les jours de fête, nous allâmes chercher des feuillages dans les bois.",
+     "Du houx aux baies rouges, du lierre pris aux vieux chênes et des branches de pin fraîches.",
+     "Mira remplit son panier, puis son capuchon.",
+     "Le traîneau rentra si chargé qu’il fallut deux d’entre nous pour le tirer."
     ]
    }
   },
@@ -955,7 +1116,8 @@
     "en": "Christmas Eve",
     "es": "Nochebuena",
     "vi": "Đêm Giáng sinh",
-    "ko": "성탄절 전야"
+    "ko": "성탄절 전야",
+    "fr": "La veille de Noël"
    },
    "lines": {
     "en": [
@@ -981,6 +1143,12 @@
      "광장에 면한 모든 창문에는 촛불이 하나씩 놓였다.",
      "합창단이 내리는 눈 아래서 노래하자 온 마을이 함께 불렀다.",
      "교회 종이 울리자 아이들은 아침을 기다리려 집으로 달려갔다."
+    ],
+    "fr": [
+     "La veille de Noël, nous suspendîmes des lanternes tout autour de la fontaine.",
+     "À chaque fenêtre de la place brillait une bougie.",
+     "La chorale chanta sous la neige qui tombait, et toute la ville chanta avec elle.",
+     "Quand la cloche de l’église sonna, les enfants coururent chez eux attendre le matin."
     ]
    }
   },
@@ -996,7 +1164,8 @@
     "en": "The Christmas Feast",
     "es": "El banquete de Navidad",
     "vi": "Bữa tiệc Giáng sinh",
-    "ko": "성탄절 잔치"
+    "ko": "성탄절 잔치",
+    "fr": "Le festin de Noël"
    },
    "lines": {
     "en": [
@@ -1022,6 +1191,12 @@
      "거위 구이와 사과 파이, 화덕에서 막 나와 아직 따뜻한 빵이 있었다.",
      "바이올린 연주자는 춤추는 사람들이 그만해 달라고 빌 때까지 연주했고, 그러고도 더 연주했다.",
      "우리는 지나가는 한 해와 다가오는 새해를 위해 잔을 들었다."
+    ],
+    "fr": [
+     "La maison de la guilde n’avait jamais été aussi pleine.",
+     "Il y avait de l’oie rôtie, des tartes aux pommes et du pain encore chaud sorti du four.",
+     "Le violoneux joua jusqu’à ce que les danseurs le supplient de s’arrêter, puis il joua encore.",
+     "Nous levâmes nos coupes à l’année écoulée et à celle qui venait."
     ]
    }
   },
@@ -1037,7 +1212,8 @@
     "en": "The Sledding Hill",
     "es": "La colina de los trineos",
     "vi": "Đồi trượt tuyết",
-    "ko": "썰매 타는 언덕"
+    "ko": "썰매 타는 언덕",
+    "fr": "La colline des traîneaux"
    },
    "lines": {
     "en": [
@@ -1063,6 +1239,12 @@
      "아이들은 썰매를 끌고 성 언덕에 올랐다.",
      "아이들은 소리를 지르며 내려왔고, 코부터 눈에 처박힌 아이도 여럿이었다.",
      "언덕 위의 부모들은 그저 구경만 하는 척했다."
+    ],
+    "fr": [
+     "Le lendemain du festin, personne ne voulait travailler.",
+     "Les jeunes traînèrent leurs luges jusqu’en haut de la colline du Château.",
+     "Ils dévalèrent la pente en criant, et plus d’un finit le nez dans la neige.",
+     "En haut, les parents faisaient semblant de ne faire que regarder."
     ]
    }
   },
@@ -1078,7 +1260,8 @@
     "en": "The Winter Tourney",
     "es": "El torneo de invierno",
     "vi": "Giải đấu mùa đông",
-    "ko": "겨울 기사 시합"
+    "ko": "겨울 기사 시합",
+    "fr": "Le tournoi d’hiver"
    },
    "lines": {
     "en": [
@@ -1104,6 +1287,12 @@
      "눈 덮인 들판에 화려한 천막들이 세워지고 깃발들이 바람에 펄럭였다.",
      "두 기수가 울타리를 따라 우레처럼 달려왔고, 한 창이 방패에 부딪혀 부러졌다.",
      "두 기사 모두 안장에서 떨어지지 않았고, 구경꾼들은 둘에게 모두 환호했다."
+    ],
+    "fr": [
+     "Les chevaliers ne voulaient pas attendre le printemps.",
+     "Des tentes aux couleurs vives s’élevèrent sur le terrain enneigé, et les bannières claquaient au vent.",
+     "Deux cavaliers chargèrent de part et d’autre de la barrière, et une lance se brisa contre un bouclier.",
+     "Les deux chevaliers restèrent en selle, et la foule les acclama tous les deux."
     ]
    }
   },
@@ -1119,7 +1308,8 @@
     "en": "Snow at the University",
     "es": "Nieve en la universidad",
     "vi": "Tuyết ở trường đại học",
-    "ko": "대학에 내린 눈"
+    "ko": "대학에 내린 눈",
+    "fr": "La neige à l’université"
    },
    "lines": {
     "en": [
@@ -1145,6 +1335,12 @@
      "학생들에게는 다른 계획이 있었다.",
      "정오가 되자 대학 안뜰은 눈싸움터가 되었다.",
      "늙은 선생은 문간에서 고개를 저으며 미소를 지었다."
+    ],
+    "fr": [
+     "Maître Anselm avait prévu une leçon sur les étoiles.",
+     "Ses étudiants avaient d’autres projets.",
+     "À midi, la cour du collège était devenue un champ de bataille de boules de neige.",
+     "Sur le seuil, le vieux maître secoua la tête, le sourire aux lèvres."
     ]
    }
   },
@@ -1160,7 +1356,8 @@
     "en": "The Windmill in Snow",
     "es": "El molino de viento bajo la nieve",
     "vi": "Cối xay gió giữa tuyết",
-    "ko": "눈 속의 풍차"
+    "ko": "눈 속의 풍차",
+    "fr": "Le moulin à vent sous la neige"
    },
    "lines": {
     "en": [
@@ -1186,6 +1383,12 @@
      "하얀 들판 위로 풍차 날개가 쉬지 않고 돌았다.",
      "저녁이 되자 수레는 밀가루 자루로 가득 찼다.",
      "새해에는 집집마다 갓 구운 빵이 놓일 터였다."
+    ],
+    "fr": [
+     "Un vent froid souffla toute la journée, pour le plus grand bonheur du meunier.",
+     "Les ailes tournèrent sans répit au-dessus des champs blancs.",
+     "Le soir venu, la charrette était pleine de sacs de farine.",
+     "Il y aurait du pain frais dans chaque maison pour la nouvelle année."
     ]
    }
   },
@@ -1201,7 +1404,8 @@
     "en": "The Wool Fair",
     "es": "La feria de la lana",
     "vi": "Hội chợ len",
-    "ko": "양모 장터"
+    "ko": "양모 장터",
+    "fr": "La foire à la laine"
    },
    "lines": {
     "en": [
@@ -1227,6 +1431,12 @@
      "광장에는 양모 꾸러미들이 쌓였고, 염색공들은 빨강과 파랑, 노랑 천을 내걸었다.",
      "북쪽에서 온 직조공이 빛이 비쳐 보일 만큼 고운 천을 들어 보였다.",
      "저녁이 되자 우리의 양모는 모두 팔렸고, 마을의 돈주머니는 두둑해졌다."
+    ],
+    "fr": [
+     "Des marchands de trois villes vinrent à la foire d’hiver à la laine.",
+     "Des ballots de laine s’entassaient sur la place, et les teinturiers suspendirent des étoffes rouges, bleues et jaunes.",
+     "Un tisserand du nord leva une étoffe si fine qu’on voyait la lumière à travers.",
+     "Le soir venu, notre laine était vendue, et la bourse de la ville était bien remplie."
     ]
    }
   },
@@ -1242,7 +1452,8 @@
     "en": "The New Year's Bells",
     "es": "Las campanas de Año Nuevo",
     "vi": "Tiếng chuông năm mới",
-    "ko": "새해의 종소리"
+    "ko": "새해의 종소리",
+    "fr": "Les cloches du Nouvel An"
    },
    "lines": {
     "en": [
@@ -1268,6 +1479,12 @@
      "우리는 등불을 높이 들고 눈 속에서 기다렸다.",
      "자정이 되자 커다란 종들이 지붕 위로 울려 퍼졌다.",
      "이웃들이 서로를 껴안았고, 새해가 시작되었다."
+    ],
+    "fr": [
+     "Le dernier soir de l’année, toute la ville se rassembla devant la cathédrale.",
+     "Nous levâmes nos lanternes et attendîmes dans la neige.",
+     "À minuit, les grandes cloches sonnèrent au-dessus des toits.",
+     "Les voisins s’embrassèrent, et une nouvelle année commença."
     ]
    }
   }
