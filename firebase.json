@@ -59,6 +59,24 @@
             "value": "application/octet-stream"
           }
         ]
+      },
+      {
+        "source": "/tales/tales.json",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=300"
+          }
+        ]
+      },
+      {
+        "source": "/tales/*.webp",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=86400"
+          }
+        ]
       }
     ]
   }

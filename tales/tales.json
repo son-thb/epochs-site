@@ -1,0 +1,1275 @@
+{
+ "tales": [
+  {
+   "date": "2026-12-01",
+   "id": "first-frost",
+   "image": "https://playepochs.com/tales/2026-12-01-first-frost.webp",
+   "sha256": "35797978182bc0ad1892406e2acc70f2e9c6d9bb60d0e2e631d2d53df52918c7",
+   "size": 208904,
+   "thumb": "https://playepochs.com/tales/2026-12-01-first-frost-thumb.webp",
+   "weather": "snow",
+   "title": {
+    "en": "The First Frost",
+    "es": "La primera helada",
+    "vi": "Sương giá đầu mùa",
+    "ko": "첫서리"
+   },
+   "lines": {
+    "en": [
+     "We woke to a white valley.",
+     "The grass crunched under our feet, and the log by the fire had grown a coat of ice.",
+     "Little Ama puffed at the air and laughed to see her breath.",
+     "We built the fire high and knew the cold months had come."
+    ],
+    "es": [
+     "Despertamos y encontramos el valle cubierto de blanco.",
+     "La hierba crujía bajo nuestros pies y el tronco junto al fuego se había cubierto de hielo.",
+     "La pequeña Ama sopló al aire y se rio al ver su aliento.",
+     "Avivamos el fuego y supimos que habían llegado los meses de frío."
+    ],
+    "vi": [
+     "Chúng ta thức dậy giữa một thung lũng trắng xóa.",
+     "Cỏ giòn rụm dưới chân và khúc gỗ bên đống lửa đã khoác một lớp băng.",
+     "Bé Ama hà hơi vào không khí rồi bật cười khi thấy hơi thở của mình.",
+     "Chúng ta nhóm lửa thật lớn và biết rằng những tháng lạnh đã đến."
+    ],
+    "ko": [
+     "우리가 눈을 뜨니 골짜기가 하얗게 변해 있었다.",
+     "발밑에서 풀이 바스락거렸고, 불가의 통나무에는 얼음이 덮여 있었다.",
+     "어린 아마는 입김을 후 하고 내뿜고는 그것을 보며 웃었다.",
+     "우리는 불을 높이 피우며 추운 계절이 왔음을 알았다."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "id": "winter-stores",
+   "image": "https://playepochs.com/tales/2026-12-02-winter-stores.webp",
+   "sha256": "51d3aaecec671c2111f33d849722a797b1115a5c0ee0e2884cb91700e0b26772",
+   "size": 249530,
+   "thumb": "https://playepochs.com/tales/2026-12-02-winter-stores-thumb.webp",
+   "weather": "snow",
+   "title": {
+    "en": "Filling the Stores",
+    "es": "Llenando las reservas",
+    "vi": "Tích trữ lương thực",
+    "ko": "겨울 양식 채우기"
+   },
+   "lines": {
+    "en": [
+     "Snow came early, so everyone carried what they could.",
+     "Hazelnuts, red berries and the last of the grain went down into the stone pit.",
+     "Old Nesa counted the baskets twice and said it was enough.",
+     "Above the door the dried fish swung in the wind."
+    ],
+    "es": [
+     "La nieve llegó temprano, así que todos llevaron lo que pudieron.",
+     "Guardamos avellanas, bayas rojas y el último grano en el pozo de piedra.",
+     "La anciana Nesa contó las canastas dos veces y dijo que era suficiente.",
+     "Sobre la puerta, los pescados secos se mecían con el viento."
+    ],
+    "vi": [
+     "Tuyết đến sớm nên ai cũng mang về những gì có thể.",
+     "Hạt phỉ, quả mọng đỏ và chỗ ngũ cốc cuối cùng được đưa xuống hố đá.",
+     "Cụ Nesa đếm giỏ hai lượt rồi bảo thế là đủ.",
+     "Phía trên cửa, những con cá khô đung đưa trong gió."
+    ],
+    "ko": [
+     "눈이 일찍 내려 모두가 저마다 들 수 있는 것을 날랐다.",
+     "개암과 붉은 열매와 마지막 곡식이 돌로 쌓은 저장 구덩이에 차곡차곡 들어갔다.",
+     "늙은 네사는 바구니를 두 번 세어 보고는 충분하다고 말했다.",
+     "문 위에 걸린 말린 물고기가 바람에 흔들렸다."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "id": "tracks-in-the-snow",
+   "image": "https://playepochs.com/tales/2026-12-03-tracks-in-the-snow.webp",
+   "sha256": "64af26a6d3ea605a3292d6228954d3ce5e21c0640c54f3e73282d3d159b4a4ea",
+   "size": 205124,
+   "thumb": "https://playepochs.com/tales/2026-12-03-tracks-in-the-snow-thumb.webp",
+   "weather": "snow",
+   "title": {
+    "en": "Tracks in the Snow",
+    "es": "Huellas en la nieve",
+    "vi": "Dấu chân trên tuyết",
+    "ko": "눈 위의 발자국"
+   },
+   "lines": {
+    "en": [
+     "Fresh snow tells the truth about who passed in the night.",
+     "Tamo and his sister found a line of hoofprints among the birches.",
+     "They followed it all morning, without a word between them.",
+     "At the edge of the wood the deer stood waiting, and the hunters held their breath."
+    ],
+    "es": [
+     "La nieve recién caída dice la verdad sobre quién pasó durante la noche.",
+     "Tamo y su hermana encontraron una hilera de huellas de pezuñas entre los abedules.",
+     "Las siguieron toda la mañana sin decirse una palabra.",
+     "Al borde del bosque, el venado estaba esperando y los cazadores contuvieron el aliento."
+    ],
+    "vi": [
+     "Tuyết mới cho biết rõ ai đã đi qua trong đêm.",
+     "Tamo và em gái tìm thấy một hàng dấu móng giữa những cây bạch dương.",
+     "Hai anh em lần theo dấu vết suốt buổi sáng, chẳng nói với nhau lời nào.",
+     "Ở bìa rừng, con hươu đứng đợi còn những người đi săn nín thở."
+    ],
+    "ko": [
+     "새로 내린 눈은 밤사이 누가 지나갔는지 숨김없이 알려 주었다.",
+     "타모와 그의 누이는 자작나무 사이에서 길게 이어진 발굽 자국을 발견했다.",
+     "둘은 말 한마디 나누지 않고 아침 내내 그 자국을 따라갔다.",
+     "숲 가장자리에는 사슴이 기다리듯 서 있었고, 사냥꾼들은 숨을 죽였다."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "id": "the-long-night",
+   "image": "https://playepochs.com/tales/2026-12-04-the-long-night.webp",
+   "sha256": "3faf1e97beca31c52f41f241db430575125e364e740a8c8e5ee7d24aec86b71c",
+   "size": 200294,
+   "thumb": "https://playepochs.com/tales/2026-12-04-the-long-night-thumb.webp",
+   "weather": "embers",
+   "title": {
+    "en": "The Storyteller's Fire",
+    "es": "El fuego de la narradora",
+    "vi": "Bếp lửa của người kể chuyện",
+    "ko": "이야기꾼의 불"
+   },
+   "lines": {
+    "en": [
+     "The nights were long now, and nobody wanted to sleep early.",
+     "We sat close around the fire, furs over our knees.",
+     "Grandmother Iru told of the year the river froze to the bottom.",
+     "The children asked for it again, and she told it again."
+    ],
+    "es": [
+     "Las noches ya eran largas y nadie quería dormirse temprano.",
+     "Nos sentamos muy juntos alrededor del fuego, con pieles sobre las rodillas.",
+     "La abuela Iru contó la historia del año en que el río se congeló hasta el fondo.",
+     "Los niños le pidieron que la contara otra vez y ella volvió a contarla."
+    ],
+    "vi": [
+     "Giờ đây đêm đã dài và chẳng ai muốn đi ngủ sớm.",
+     "Chúng ta ngồi sát bên đống lửa, phủ những tấm da thú lên đầu gối.",
+     "Bà Iru kể về năm dòng sông đóng băng tận đáy.",
+     "Lũ trẻ xin nghe lại và bà lại kể một lần nữa."
+    ],
+    "ko": [
+     "이제 밤이 길어져 아무도 일찍 잠들고 싶어 하지 않았다.",
+     "우리는 무릎에 모피를 덮고 불가에 옹기종기 앉았다.",
+     "이루 할머니는 강이 바닥까지 얼어붙었던 해의 이야기를 들려주었다.",
+     "아이들이 다시 들려 달라고 하자 할머니는 이야기를 다시 들려주었다."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "id": "the-frozen-river",
+   "image": "https://playepochs.com/tales/2026-12-05-the-frozen-river.webp",
+   "sha256": "5ff4f7423a637a03b14b4ea09f5c9e0943c8c87cdcf0decc52566b5381a5bb3e",
+   "size": 249078,
+   "thumb": "https://playepochs.com/tales/2026-12-05-the-frozen-river-thumb.webp",
+   "weather": "glow",
+   "title": {
+    "en": "The Frozen River",
+    "es": "El río congelado",
+    "vi": "Dòng sông đóng băng",
+    "ko": "얼어붙은 강"
+   },
+   "lines": {
+    "en": [
+     "The river stopped moving in the night.",
+     "By morning we had cut a hole in the ice and dropped our bone hooks into the dark water.",
+     "The fish came up silver and cold, one after another.",
+     "Little Kef slid across the ice on his belly until his mother called him back."
+    ],
+    "es": [
+     "El río dejó de correr durante la noche.",
+     "Al llegar la mañana, ya habíamos abierto un agujero en el hielo y lanzado nuestros anzuelos de hueso al agua oscura.",
+     "Los peces salían plateados y fríos, uno tras otro.",
+     "El pequeño Kef se deslizó sobre el hielo boca abajo hasta que su madre lo llamó para que regresara."
+    ],
+    "vi": [
+     "Dòng sông ngừng trôi trong đêm.",
+     "Đến sáng, chúng ta đã đục một lỗ trên băng và thả những chiếc lưỡi câu bằng xương xuống làn nước tối.",
+     "Từng con cá bạc óng, lạnh ngắt được kéo lên.",
+     "Bé Kef nằm sấp trượt trên mặt băng cho đến khi mẹ gọi về."
+    ],
+    "ko": [
+     "밤사이 강물이 흐르기를 멈추었다.",
+     "아침이 되자 우리는 얼음에 구멍을 뚫고 어두운 물속에 뼈 낚시바늘을 드리웠다.",
+     "물고기들이 차가운 은빛을 띠며 하나둘 올라왔다.",
+     "어린 케프는 어머니가 부르실 때까지 배를 깔고 얼음 위를 미끄러져 다녔다."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "id": "the-warm-kiln",
+   "image": "https://playepochs.com/tales/2026-12-06-the-warm-kiln.webp",
+   "sha256": "d9f4d30f4c991399ba6f1ec57453c9d359d111a7d331cd655141723903c5371d",
+   "size": 207254,
+   "thumb": "https://playepochs.com/tales/2026-12-06-the-warm-kiln-thumb.webp",
+   "weather": "embers",
+   "title": {
+    "en": "The Warm Kiln",
+    "es": "El cálido horno",
+    "vi": "Lò nung ấm áp",
+    "ko": "따뜻한 가마"
+   },
+   "lines": {
+    "en": [
+     "Snow lay on the walls of the potters' yard, but the kiln stayed hot.",
+     "Neighbours came by with cold hands and stayed to talk.",
+     "The potter lifted out jars still warm from the fire.",
+     "Even the donkey stood as close to the kiln as he dared."
+    ],
+    "es": [
+     "La nieve cubría las paredes del patio de los alfareros, pero el horno seguía caliente.",
+     "Los vecinos llegaban con las manos frías y se quedaban a conversar.",
+     "El alfarero sacó vasijas que aún estaban calientes por el fuego.",
+     "Hasta el burro se acercó al horno tanto como se atrevió."
+    ],
+    "vi": [
+     "Tuyết phủ trên những bức tường quanh sân của những người thợ gốm nhưng lò nung vẫn nóng.",
+     "Hàng xóm ghé qua với đôi bàn tay lạnh cóng rồi ở lại trò chuyện.",
+     "Người thợ gốm lấy ra những chiếc chum vẫn còn ấm hơi lửa.",
+     "Ngay cả chú lừa cũng đứng sát lò nung hết mức nó dám."
+    ],
+    "ko": [
+     "도공들의 작업장 담장에는 눈이 쌓였지만 가마는 뜨겁게 달아 있었다.",
+     "이웃들은 차가운 손을 녹이러 들렀다가 남아서 이야기를 나누었다.",
+     "도공은 불기운이 아직 남아 따뜻한 항아리들을 꺼냈다.",
+     "당나귀조차 가마에 다가갈 수 있는 만큼 가까이 서 있었다."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "id": "over-the-pass",
+   "image": "https://playepochs.com/tales/2026-12-07-over-the-pass.webp",
+   "sha256": "f2fa3f98e3d9bc6c8e387201d75e3732b7050517ff42f7963218e421f81fe42b",
+   "size": 197252,
+   "thumb": "https://playepochs.com/tales/2026-12-07-over-the-pass-thumb.webp",
+   "weather": "snow",
+   "title": {
+    "en": "Over the Pass",
+    "es": "Al otro lado del paso",
+    "vi": "Qua đèo",
+    "ko": "고개를 넘어"
+   },
+   "lines": {
+    "en": [
+     "The traders were late, and we feared the snow had closed the pass.",
+     "At dusk a line of donkeys came down the mountain path.",
+     "Their packs were heavy with copper, and their beards were white with frost.",
+     "We opened the gate and put the soup back on the fire."
+    ],
+    "es": [
+     "Los comerciantes se retrasaban y temíamos que la nieve hubiera cerrado el paso.",
+     "Al anochecer, una hilera de burros bajó por el sendero de la montaña.",
+     "Sus cargas pesaban por el cobre y sus barbas estaban blancas de escarcha.",
+     "Abrimos el portón y volvimos a poner la sopa al fuego."
+    ],
+    "vi": [
+     "Đoàn thương nhân đến muộn và chúng ta sợ tuyết đã lấp mất đường đèo.",
+     "Lúc chạng vạng, một đoàn lừa đi xuống con đường núi.",
+     "Những kiện hàng trên lưng chúng nặng trĩu đồng còn râu chúng trắng xóa sương giá.",
+     "Chúng ta mở cổng và đặt nồi súp trở lại bếp lửa."
+    ],
+    "ko": [
+     "상인들이 늦어지자 우리는 눈 때문에 고개가 막혔을까 걱정했다.",
+     "해 질 무렵 당나귀들이 줄지어 산길을 내려왔다.",
+     "당나귀들의 짐에는 구리가 가득해 무거웠고, 턱수염은 서리로 하얗게 변해 있었다.",
+     "우리는 문을 열고 수프를 다시 불에 올렸다."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "id": "lamplight-looms",
+   "image": "https://playepochs.com/tales/2026-12-08-lamplight-looms.webp",
+   "sha256": "2e165f71a7133d841b96f07b3863a47bfab5e8c41a00cb54a5ebb9abd68432b3",
+   "size": 193480,
+   "thumb": "https://playepochs.com/tales/2026-12-08-lamplight-looms-thumb.webp",
+   "weather": "glow",
+   "title": {
+    "en": "Weaving by Lamplight",
+    "es": "Tejiendo a la luz de las lámparas",
+    "vi": "Dệt vải bên ánh đèn",
+    "ko": "등불 아래의 직조"
+   },
+   "lines": {
+    "en": [
+     "When the fields slept, the looms woke.",
+     "Every evening the clay lamps burned while the women wove.",
+     "Red thread, then blue, then red again, row by row.",
+     "By spring there would be cloaks for every child in the house."
+    ],
+    "es": [
+     "Cuando los campos dormían, los telares despertaban.",
+     "Cada noche, las lámparas de barro ardían mientras las mujeres tejían.",
+     "Hilo rojo, luego azul y después rojo otra vez, hilera por hilera.",
+     "Para la primavera habría capas para cada niño de la casa."
+    ],
+    "vi": [
+     "Khi đồng ruộng ngủ yên, những khung cửi thức giấc.",
+     "Mỗi tối, đèn đất cháy sáng trong khi những người phụ nữ dệt vải.",
+     "Chỉ đỏ rồi chỉ xanh rồi lại chỉ đỏ, hết hàng này đến hàng khác.",
+     "Đến mùa xuân, mỗi đứa trẻ trong nhà sẽ có một chiếc áo choàng."
+    ],
+    "ko": [
+     "밭이 잠들면 베틀이 깨어났다.",
+     "여인들이 베를 짜는 동안 날마다 저녁이면 진흙 등잔에 불이 타올랐다.",
+     "붉은 실 다음에 파란 실, 그리고 다시 붉은 실을 한 줄 한 줄 엮었다.",
+     "봄이 오면 집 안의 아이들 모두에게 망토가 생길 터였다."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "id": "first-snow-market",
+   "image": "https://playepochs.com/tales/2026-12-09-first-snow-market.webp",
+   "sha256": "327f1f746bf1e0d3b21e6a81667f9b9c547355de3b3f6a5524aed396a11ba64a",
+   "size": 239394,
+   "thumb": "https://playepochs.com/tales/2026-12-09-first-snow-market-thumb.webp",
+   "weather": "snow",
+   "title": {
+    "en": "First Snow at the Market",
+    "es": "La primera nieve en el mercado",
+    "vi": "Tuyết đầu mùa ở chợ",
+    "ko": "장터의 첫눈"
+   },
+   "lines": {
+    "en": [
+     "The first snowflakes fell on market day.",
+     "Traders pulled their awnings tight and kept on calling out their prices.",
+     "Children ran between the stalls with their tongues out, catching flakes.",
+     "The scales never stopped, snow or no snow."
+    ],
+    "es": [
+     "Los primeros copos de nieve cayeron el día de mercado.",
+     "Los comerciantes tensaron sus toldos y siguieron anunciando sus precios.",
+     "Los niños corrían entre los puestos con la lengua afuera, atrapando copos.",
+     "Las balanzas nunca se detuvieron, con nieve o sin ella."
+    ],
+    "vi": [
+     "Những bông tuyết đầu mùa rơi xuống vào ngày họp chợ.",
+     "Các thương nhân kéo căng mái che rồi tiếp tục rao giá.",
+     "Lũ trẻ chạy giữa các sạp hàng, thè lưỡi hứng tuyết.",
+     "Dù có tuyết hay không, những chiếc cân vẫn không ngừng hoạt động."
+    ],
+    "ko": [
+     "장날에 첫 눈송이가 내렸다.",
+     "상인들은 차양을 팽팽히 당겨 매고 계속해서 물건값을 외쳤다.",
+     "아이들은 혀를 내밀어 눈송이를 받으며 가판대 사이를 뛰어다녔다.",
+     "눈이 오든 말든 저울은 쉴 새 없이 움직였다."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "id": "counting-the-granary",
+   "image": "https://playepochs.com/tales/2026-12-10-counting-the-granary.webp",
+   "sha256": "c037766c73b420bb464142c93448693c684e2f53336c9949b425e90b11e1ab6e",
+   "size": 194384,
+   "thumb": "https://playepochs.com/tales/2026-12-10-counting-the-granary-thumb.webp",
+   "weather": "glow",
+   "title": {
+    "en": "Counting the Granary",
+    "es": "La cuenta del granero",
+    "vi": "Kiểm đếm kho lương",
+    "ko": "곡물 창고의 셈"
+   },
+   "lines": {
+    "en": [
+     "Before the deep winter, the scribe counted every jar.",
+     "He pressed a mark into the clay tablet for each sack carried in.",
+     "When he was done, he read the number out loud.",
+     "It was the biggest number our town had ever heard."
+    ],
+    "es": [
+     "Antes de que llegara lo más crudo del invierno, el escriba contó cada vasija.",
+     "Hizo una marca en la tablilla de arcilla por cada saco que entraban.",
+     "Cuando terminó, leyó el número en voz alta.",
+     "Era el número más grande que nuestro pueblo había escuchado jamás."
+    ],
+    "vi": [
+     "Trước khi mùa đông trở rét đậm, người thư ký đếm từng chiếc chum.",
+     "Mỗi bao lương thực được mang vào, ông lại ấn một dấu lên bảng đất sét.",
+     "Khi đếm xong, ông đọc to con số ấy.",
+     "Đó là con số lớn nhất mà thị trấn chúng ta từng nghe."
+    ],
+    "ko": [
+     "겨울이 깊어지기 전에 서기관이 항아리마다 수를 세었다.",
+     "그는 자루가 하나씩 들어올 때마다 점토판에 표시를 눌러 새겼다.",
+     "셈을 마친 그는 그 숫자를 큰 소리로 읽었다.",
+     "그것은 우리 마을에서 이제껏 들어 본 가장 큰 숫자였다."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "id": "the-smith-in-winter",
+   "image": "https://playepochs.com/tales/2026-12-11-the-smith-in-winter.webp",
+   "sha256": "d1dafcb4a020922c8f7a86969096003d0033113e99bc7d1966abe94b91a108a2",
+   "size": 227544,
+   "thumb": "https://playepochs.com/tales/2026-12-11-the-smith-in-winter-thumb.webp",
+   "weather": "embers",
+   "title": {
+    "en": "The Smith in Winter",
+    "es": "El herrero en invierno",
+    "vi": "Người thợ rèn giữa mùa đông",
+    "ko": "겨울의 대장장이"
+   },
+   "lines": {
+    "en": [
+     "Snow on the roof, fire in the forge.",
+     "The smith beat the glowing iron while his apprentice pumped the bellows.",
+     "Sparks jumped out into the cold and died in the snow.",
+     "Half the street found a reason to stand by his door that day."
+    ],
+    "es": [
+     "Nieve en el techo, fuego en la fragua.",
+     "El herrero golpeaba el hierro al rojo vivo mientras su aprendiz accionaba el fuelle.",
+     "Las chispas saltaban al frío y se apagaban en la nieve.",
+     "Ese día, la mitad de la calle encontró una razón para quedarse junto a su puerta."
+    ],
+    "vi": [
+     "Tuyết trên mái nhà, lửa trong lò rèn.",
+     "Người thợ rèn đập thanh sắt đỏ rực trong khi cậu học việc kéo bễ.",
+     "Tia lửa bắn ra giữa trời lạnh rồi tắt lịm trong tuyết.",
+     "Hôm ấy, nửa con phố đều tìm cớ đứng bên cửa nhà ông."
+    ],
+    "ko": [
+     "지붕에는 눈이 쌓이고 화덕에는 불이 타올랐다.",
+     "대장장이가 벌겋게 달아오른 쇠를 두드리는 동안 그의 견습생은 풀무질을 했다.",
+     "불꽃이 차가운 바깥으로 튀어나가 눈 속에서 사그라졌다.",
+     "그날 거리의 절반이나 되는 사람들이 저마다 핑계를 대며 그의 문 곁에 서 있었다."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "id": "the-lighthouse-storm",
+   "image": "https://playepochs.com/tales/2026-12-12-the-lighthouse-storm.webp",
+   "sha256": "f5469bbe06acec51a9bcb150192ecbefed59c71bc2200f9cfad8d4f1d56a2b50",
+   "size": 211844,
+   "thumb": "https://playepochs.com/tales/2026-12-12-the-lighthouse-storm-thumb.webp",
+   "weather": "embers",
+   "title": {
+    "en": "The Lighthouse in the Storm",
+    "es": "El faro en la tormenta",
+    "vi": "Ngọn hải đăng trong bão",
+    "ko": "폭풍 속의 등대"
+   },
+   "lines": {
+    "en": [
+     "The storm came in from the sea at noon and grew worse by dark.",
+     "The keeper climbed the tower and fed the great fire all night.",
+     "Near midnight a sail appeared between the waves, heading for the light.",
+     "In the morning the sailors brought him a jar of their best wine."
+    ],
+    "es": [
+     "La tormenta llegó del mar al mediodía y empeoró al caer la noche.",
+     "El farero subió a la torre y alimentó el gran fuego durante toda la noche.",
+     "Cerca de la medianoche, apareció una vela entre las olas, rumbo a la luz.",
+     "Por la mañana, los marineros le llevaron una vasija de su mejor vino."
+    ],
+    "vi": [
+     "Cơn bão từ biển kéo vào lúc giữa trưa và đến tối càng dữ dội hơn.",
+     "Người giữ đèn trèo lên tháp và thêm củi cho ngọn lửa lớn suốt đêm.",
+     "Gần nửa đêm, một cánh buồm xuất hiện giữa những con sóng, hướng về phía ánh lửa.",
+     "Sáng hôm sau, các thủy thủ mang đến cho ông một vò rượu ngon nhất của họ."
+    ],
+    "ko": [
+     "한낮에 바다에서 폭풍이 밀려와 어두워질 무렵에는 더욱 거세졌다.",
+     "등대지기는 탑에 올라 밤새 큰 불에 땔감을 넣었다.",
+     "자정 가까이 파도 사이로 돛 하나가 나타나 불빛을 향해 다가왔다.",
+     "아침에 선원들은 그에게 자신들의 가장 좋은 포도주 한 항아리를 가져다주었다."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "id": "scribes-by-the-brazier",
+   "image": "https://playepochs.com/tales/2026-12-13-scribes-by-the-brazier.webp",
+   "sha256": "60ebe867826d2f6d93408af5f63ef0f165f5681a1fc4e68c04a1dd0d1e30cd4b",
+   "size": 189266,
+   "thumb": "https://playepochs.com/tales/2026-12-13-scribes-by-the-brazier-thumb.webp",
+   "weather": "glow",
+   "title": {
+    "en": "Scribes by the Brazier",
+    "es": "Escribas junto al brasero",
+    "vi": "Những người chép sách bên lò than",
+    "ko": "화로 곁의 서기관들"
+   },
+   "lines": {
+    "en": [
+     "Frost covered the library windows.",
+     "The scribes moved their desks close to the brazier and kept writing.",
+     "Every few lines someone stopped to blow on his fingers.",
+     "Nobody suggested stopping. The scrolls would not copy themselves."
+    ],
+    "es": [
+     "La escarcha cubría las ventanas de la biblioteca.",
+     "Los escribas acercaron sus mesas al brasero y siguieron escribiendo.",
+     "Cada pocas líneas, alguien se detenía para soplarse los dedos.",
+     "Nadie propuso detenerse. Los rollos no se copiarían solos."
+    ],
+    "vi": [
+     "Sương giá phủ kín cửa sổ thư viện.",
+     "Những người chép sách chuyển bàn lại gần lò than và tiếp tục viết.",
+     "Cứ viết được vài dòng lại có người dừng tay hà hơi vào những ngón tay.",
+     "Không ai đề nghị nghỉ. Những cuộn sách đâu thể tự chép lấy mình."
+    ],
+    "ko": [
+     "도서관 창문은 서리로 뒤덮였다.",
+     "서기관들은 책상을 화로 가까이 옮기고 계속 글을 썼다.",
+     "몇 줄을 쓸 때마다 누군가 손을 멈추고 손가락에 입김을 불었다.",
+     "아무도 그만하자고 하지 않았다. 두루마리가 저절로 베껴질 리는 없었다."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "id": "ploughs-wait-for-spring",
+   "image": "https://playepochs.com/tales/2026-12-14-ploughs-wait-for-spring.webp",
+   "sha256": "a64e31a40df8de56d7d3e4bcaa71961e17f731ad7a1055c768042e23a72bd9cb",
+   "size": 214078,
+   "thumb": "https://playepochs.com/tales/2026-12-14-ploughs-wait-for-spring-thumb.webp",
+   "weather": "snow",
+   "title": {
+    "en": "The Ploughs Wait",
+    "es": "Los arados esperan",
+    "vi": "Những chiếc cày đợi mùa xuân",
+    "ko": "기다리는 쟁기"
+   },
+   "lines": {
+    "en": [
+     "The fields were white and quiet.",
+     "In the barn, the farmer and his son oiled the iron ploughshares one by one.",
+     "The oxen watched from their stall, chewing slowly.",
+     "Spring was far away, but the ploughs would be ready."
+    ],
+    "es": [
+     "Los campos estaban blancos y en silencio.",
+     "En el granero, el agricultor y su hijo aceitaban una por una las rejas de hierro de los arados.",
+     "Los bueyes los observaban desde su establo, masticando despacio.",
+     "La primavera estaba lejos, pero los arados estarían listos."
+    ],
+    "vi": [
+     "Những cánh đồng trắng xóa và yên ắng.",
+     "Trong nhà kho, người nông dân và con trai lần lượt tra dầu lên những lưỡi cày bằng sắt.",
+     "Đàn bò đứng trong chuồng nhìn theo, chậm rãi nhai.",
+     "Mùa xuân còn xa nhưng những chiếc cày sẽ sẵn sàng."
+    ],
+    "ko": [
+     "들판은 하얗고 고요했다.",
+     "헛간에서 농부와 그의 아들은 쇠로 만든 쟁기날에 하나씩 기름을 발랐다.",
+     "외양간의 소들은 천천히 되새김질하며 그 모습을 지켜보았다.",
+     "봄은 아직 멀었지만 쟁기들은 준비될 터였다."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "id": "the-winter-feast",
+   "image": "https://playepochs.com/tales/2026-12-15-the-winter-feast.webp",
+   "sha256": "9d269356026c7751eb8495184e6028af5cf30d7e11447ba58c506cf5b7079718",
+   "size": 229056,
+   "thumb": "https://playepochs.com/tales/2026-12-15-the-winter-feast-thumb.webp",
+   "weather": "glow",
+   "title": {
+    "en": "The Winter Feast",
+    "es": "La fiesta de invierno",
+    "vi": "Bữa tiệc mùa đông",
+    "ko": "겨울 잔치"
+   },
+   "lines": {
+    "en": [
+     "For the winter feast, we hung green garlands between the columns of the forum.",
+     "Long tables filled with bread, figs and warm wine.",
+     "Friends gave each other candles and little clay figures.",
+     "For one night, the magistrate served the food himself."
+    ],
+    "es": [
+     "Para la fiesta de invierno, colgamos guirnaldas verdes entre las columnas del foro.",
+     "Largas mesas se llenaron de pan, higos y vino caliente.",
+     "Los amigos se regalaron velas y pequeñas figuras de barro.",
+     "Por una noche, el propio magistrado sirvió la comida."
+    ],
+    "vi": [
+     "Để mừng bữa tiệc mùa đông, chúng ta treo những dây lá xanh giữa các cột ở quảng trường.",
+     "Những chiếc bàn dài đầy ắp bánh mì, quả sung và rượu vang ấm.",
+     "Bạn bè tặng nhau nến và những bức tượng đất sét nhỏ.",
+     "Trong một đêm, vị quan đích thân phục vụ thức ăn."
+    ],
+    "ko": [
+     "겨울 잔치를 위해 우리는 광장 기둥 사이에 푸른 잎으로 만든 화환을 걸었다.",
+     "긴 상마다 빵과 무화과와 따뜻한 포도주가 가득 놓였다.",
+     "친구들은 서로에게 양초와 작은 진흙 인형을 선물했다.",
+     "그날 밤만은 행정관이 직접 음식을 날랐다."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "id": "steam-from-the-baths",
+   "image": "https://playepochs.com/tales/2026-12-16-steam-from-the-baths.webp",
+   "sha256": "9898572b431514bff334dae48cb183edc933cddc6d3a0dd078bf6721674f4db3",
+   "size": 212164,
+   "thumb": "https://playepochs.com/tales/2026-12-16-steam-from-the-baths-thumb.webp",
+   "weather": "snow",
+   "title": {
+    "en": "Steam from the Baths",
+    "es": "El vapor de los baños",
+    "vi": "Hơi nước từ nhà tắm",
+    "ko": "목욕탕의 김"
+   },
+   "lines": {
+    "en": [
+     "Snow fell on the bathhouse roof and melted before it settled.",
+     "Inside the colonnade the warm pool steamed like a pot.",
+     "People sat wrapped in linen and traded the news of the day.",
+     "Nobody hurried home in that weather."
+    ],
+    "es": [
+     "La nieve caía sobre el techo de los baños y se derretía antes de acumularse.",
+     "Dentro de la columnata, la piscina caliente soltaba vapor como una olla.",
+     "La gente se sentaba envuelta en lino e intercambiaba las noticias del día.",
+     "Con ese clima, nadie tenía prisa por volver a casa."
+    ],
+    "vi": [
+     "Tuyết rơi trên mái nhà tắm và tan ngay trước khi kịp đọng lại.",
+     "Bên trong hàng cột, hồ nước ấm bốc hơi như một chiếc nồi.",
+     "Mọi người quấn mình trong vải lanh, ngồi kể cho nhau nghe chuyện trong ngày.",
+     "Giữa tiết trời ấy, chẳng ai vội về nhà."
+    ],
+    "ko": [
+     "목욕탕 지붕에 내린 눈은 쌓이기도 전에 녹았다.",
+     "기둥으로 둘러싸인 안쪽에서는 따뜻한 탕이 솥처럼 김을 내뿜었다.",
+     "사람들은 아마포를 두르고 앉아 그날의 소식을 나누었다.",
+     "그런 날씨에는 아무도 서둘러 집에 가지 않았다."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "id": "the-last-olive-oil",
+   "image": "https://playepochs.com/tales/2026-12-17-the-last-olive-oil.webp",
+   "sha256": "a928440df59d39be94d58d2aa1b485a9a2e5fb1a2b33811b5c07d4e3e786f0ea",
+   "size": 214458,
+   "thumb": "https://playepochs.com/tales/2026-12-17-the-last-olive-oil-thumb.webp",
+   "weather": "glow",
+   "title": {
+    "en": "The Last Olive Oil",
+    "es": "El último aceite de oliva",
+    "vi": "Mẻ dầu ô liu cuối cùng",
+    "ko": "마지막 올리브 기름"
+   },
+   "lines": {
+    "en": [
+     "The last olives of the year came in black and shining.",
+     "The great stone turned until the oil ran gold into the amphorae.",
+     "A boy dipped his bread in the first drops and grinned.",
+     "Outside, snow settled on the bare olive grove."
+    ],
+    "es": [
+     "Llegaron las últimas aceitunas del año, negras y brillantes.",
+     "La gran piedra giró hasta que el aceite dorado corrió hacia las ánforas.",
+     "Un niño mojó su pan en las primeras gotas y sonrió.",
+     "Afuera, la nieve cubría el olivar desnudo."
+    ],
+    "vi": [
+     "Những quả ô liu cuối cùng của năm được mang về, đen bóng.",
+     "Cối đá lớn quay mãi, ép dòng dầu vàng óng chảy vào những chiếc vò hai quai.",
+     "Một cậu bé chấm bánh mì vào những giọt dầu đầu tiên rồi cười toe.",
+     "Bên ngoài, tuyết phủ xuống vườn ô liu trơ cành."
+    ],
+    "ko": [
+     "그해의 마지막 올리브가 까맣게 빛나며 들어왔다.",
+     "커다란 맷돌이 돌아가자 황금빛 기름이 항아리들에 흘러들었다.",
+     "한 소년이 처음 나온 기름 몇 방울에 빵을 찍어 먹고는 활짝 웃었다.",
+     "밖에서는 잎을 떨군 올리브 숲에 눈이 내려 쌓였다."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "id": "torchlit-theatre",
+   "image": "https://playepochs.com/tales/2026-12-18-torchlit-theatre.webp",
+   "sha256": "2a628e5d05bb84d77ba4148795defa78b28e43b464fbb2bbffd779aba06bbe1f",
+   "size": 210442,
+   "thumb": "https://playepochs.com/tales/2026-12-18-torchlit-theatre-thumb.webp",
+   "weather": "snow",
+   "title": {
+    "en": "A Play by Torchlight",
+    "es": "Una obra a la luz de las antorchas",
+    "vi": "Vở kịch dưới ánh đuốc",
+    "ko": "횃불 아래의 연극"
+   },
+   "lines": {
+    "en": [
+     "The actors would not cancel, cold or not.",
+     "We sat in our thickest cloaks on the stone seats, and the torches burned along the aisles.",
+     "When the masked king fell on his face, the whole theatre laughed.",
+     "Snow began to fall during the last scene, and nobody left."
+    ],
+    "es": [
+     "Los actores no quisieron cancelar la función, hiciera frío o no.",
+     "Nos sentamos en los asientos de piedra con nuestras capas más abrigadas, y las antorchas ardían a lo largo de los pasillos.",
+     "Cuando el rey enmascarado cayó de bruces, todo el teatro se echó a reír.",
+     "Empezó a nevar durante la última escena y nadie se fue."
+    ],
+    "vi": [
+     "Các diễn viên quyết không hủy buổi diễn, dù trời có lạnh đến đâu.",
+     "Chúng ta khoác những chiếc áo choàng dày nhất, ngồi trên ghế đá, bên những ngọn đuốc cháy dọc lối đi.",
+     "Khi ông vua đeo mặt nạ ngã sấp mặt, cả rạp cười vang.",
+     "Tuyết bắt đầu rơi trong cảnh cuối cùng và không ai bỏ về."
+    ],
+    "ko": [
+     "배우들은 춥든 말든 공연을 취소하지 않겠다고 했다.",
+     "우리는 가장 두꺼운 망토를 걸치고 돌 좌석에 앉았고, 통로를 따라 횃불이 타올랐다.",
+     "가면을 쓴 왕이 얼굴부터 넘어지자 극장 전체가 웃음을 터뜨렸다.",
+     "마지막 장면이 펼쳐지는 동안 눈이 내리기 시작했지만 아무도 자리를 뜨지 않았다."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "id": "monks-copying",
+   "image": "https://playepochs.com/tales/2026-12-19-monks-copying.webp",
+   "sha256": "3062ec4a3bfefc182fc2f2c28d4a51e23209ce2da628ce68c3c24b877a79afb6",
+   "size": 201370,
+   "thumb": "https://playepochs.com/tales/2026-12-19-monks-copying-thumb.webp",
+   "weather": "glow",
+   "title": {
+    "en": "The Scriptorium",
+    "es": "El escritorio de la abadía",
+    "vi": "Phòng chép sách",
+    "ko": "수도원의 필사실"
+   },
+   "lines": {
+    "en": [
+     "In the abbey, winter was the season for books.",
+     "Brother Aldo painted a letter in gold and blue, slowly, with the finest brush.",
+     "The stove ticked and the abbey cat slept beside it.",
+     "Outside the window the cloister lay deep in snow."
+    ],
+    "es": [
+     "En la abadía, el invierno era la estación de los libros.",
+     "El hermano Aldo pintó una letra en dorado y azul, despacio, con el pincel más fino.",
+     "La estufa crepitaba y el gato de la abadía dormía a su lado.",
+     "Al otro lado de la ventana, el claustro estaba cubierto por una gruesa capa de nieve."
+    ],
+    "vi": [
+     "Ở tu viện, mùa đông là mùa dành cho sách.",
+     "Tu sĩ Aldo chậm rãi tô một chữ cái bằng màu vàng và xanh, với cây cọ mảnh nhất.",
+     "Chiếc lò sưởi lách tách và con mèo của tu viện ngủ bên cạnh.",
+     "Ngoài cửa sổ, tuyết phủ dày khắp sân tu viện."
+    ],
+    "ko": [
+     "수도원에서 겨울은 책을 만드는 계절이었다.",
+     "알도 수사는 가장 가는 붓으로 글자 하나를 금빛과 푸른빛으로 천천히 그렸다.",
+     "난로에서는 가벼운 소리가 났고 수도원의 고양이가 그 곁에서 잠들었다.",
+     "창밖 회랑에는 눈이 깊이 쌓여 있었다."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "id": "mead-in-the-longhouse",
+   "image": "https://playepochs.com/tales/2026-12-20-mead-in-the-longhouse.webp",
+   "sha256": "faa0a771b6b4a15df592e91b15d58d991c299076925b37451932137105c161cd",
+   "size": 232570,
+   "thumb": "https://playepochs.com/tales/2026-12-20-mead-in-the-longhouse-thumb.webp",
+   "weather": "embers",
+   "title": {
+    "en": "Mead in the Longhouse",
+    "es": "Hidromiel en la casa comunal",
+    "vi": "Rượu mật ong trong nhà dài",
+    "ko": "긴 집의 벌꿀술"
+   },
+   "lines": {
+    "en": [
+     "The whole village fit inside the longhouse that night.",
+     "The fire ran down the middle of the hall, and the mead went round in horn cups.",
+     "Sigrun played the lyre until her fingers ached.",
+     "The dogs and the children fell asleep in the same pile."
+    ],
+    "es": [
+     "Aquella noche, todo el pueblo cupo en la casa comunal.",
+     "El fuego ardía a lo largo del centro del salón y la hidromiel pasaba de mano en mano en cuernos para beber.",
+     "Sigrun tocó la lira hasta que le dolieron los dedos.",
+     "Los perros y los niños se quedaron dormidos todos juntos."
+    ],
+    "vi": [
+     "Đêm ấy, cả làng quây quần vừa đủ trong nhà dài.",
+     "Lửa cháy dọc giữa gian nhà và những chiếc cốc sừng đựng rượu mật ong được chuyền tay nhau.",
+     "Sigrun gảy đàn lia đến khi những ngón tay đau nhức.",
+     "Lũ chó và lũ trẻ ngủ thiếp đi, nằm chung thành một đống."
+    ],
+    "ko": [
+     "그날 밤 온 마을 사람들이 긴 집 안에 들어왔다.",
+     "홀 한가운데를 따라 불이 타올랐고, 뿔잔에 담긴 벌꿀술이 사람들 사이를 돌았다.",
+     "시그룬은 손가락이 아플 때까지 리라를 연주했다.",
+     "개들과 아이들은 한데 뒤엉켜 잠이 들었다."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "id": "the-solstice-fires",
+   "image": "https://playepochs.com/tales/2026-12-21-the-solstice-fires.webp",
+   "sha256": "5113c0de2bb390e93f66c357a1d3ec02bda7cab77032c8cd2366a6d8385f10cd",
+   "size": 229864,
+   "thumb": "https://playepochs.com/tales/2026-12-21-the-solstice-fires-thumb.webp",
+   "weather": "embers",
+   "title": {
+    "en": "The Solstice Fires",
+    "es": "Las hogueras del solsticio",
+    "vi": "Những ngọn lửa đêm chí",
+    "ko": "동지의 불길"
+   },
+   "lines": {
+    "en": [
+     "This was the longest night of the year.",
+     "We climbed the hill with torches, a line of light winding through the snow.",
+     "At the top we lit the great fire to call the sun back.",
+     "From tomorrow, every day would be a little longer."
+    ],
+    "es": [
+     "Era la noche más larga del año.",
+     "Subimos la colina con antorchas, formando una hilera de luz que serpenteaba por la nieve.",
+     "En la cima encendimos la gran hoguera para llamar al sol de vuelta.",
+     "A partir del día siguiente, cada día sería un poco más largo."
+    ],
+    "vi": [
+     "Đó là đêm dài nhất trong năm.",
+     "Chúng ta cầm đuốc leo lên đồi, thành một dải sáng uốn lượn giữa tuyết.",
+     "Trên đỉnh đồi, chúng ta đốt ngọn lửa lớn để gọi mặt trời trở lại.",
+     "Từ ngày mai, mỗi ngày sẽ dài thêm một chút."
+    ],
+    "ko": [
+     "그날은 한 해에서 밤이 가장 긴 날이었다.",
+     "우리는 횃불을 들고 언덕을 올랐고, 빛의 행렬이 눈밭을 굽이굽이 지났다.",
+     "우리는 꼭대기에서 해를 다시 불러오려고 큰 불을 피웠다.",
+     "내일부터는 낮이 하루하루 조금씩 길어질 터였다."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "id": "pilgrims-at-the-abbey",
+   "image": "https://playepochs.com/tales/2026-12-22-pilgrims-at-the-abbey.webp",
+   "sha256": "a756bd3f697dbebfee92bf17c64c834002b5570abdfaf7b4cea3fd8f2d75af72",
+   "size": 223210,
+   "thumb": "https://playepochs.com/tales/2026-12-22-pilgrims-at-the-abbey-thumb.webp",
+   "weather": "snow",
+   "title": {
+    "en": "Pilgrims at the Gate",
+    "es": "Peregrinos en la puerta",
+    "vi": "Những người hành hương trước cổng",
+    "ko": "문 앞의 순례자들"
+   },
+   "lines": {
+    "en": [
+     "The pilgrims came out of the snow at dusk, leaning on their staffs.",
+     "They had walked for eleven days.",
+     "Brother Odo opened the gate with a lantern and a smile.",
+     "There was bread on the table and soup on the fire before they had their boots off."
+    ],
+    "es": [
+     "Al anochecer, los peregrinos aparecieron entre la nieve, apoyados en sus bastones.",
+     "Habían caminado durante once días.",
+     "El hermano Odo abrió la puerta con un farol y una sonrisa.",
+     "Había pan en la mesa y sopa al fuego antes de que se quitaran las botas."
+    ],
+    "vi": [
+     "Lúc chạng vạng, những người hành hương chống gậy bước ra từ màn tuyết.",
+     "Họ đã đi bộ suốt mười một ngày.",
+     "Tu sĩ Odo mang đèn lồng ra mở cổng, miệng mỉm cười.",
+     "Họ còn chưa kịp cởi giày thì bánh mì đã có trên bàn và súp đã được đặt lên bếp."
+    ],
+    "ko": [
+     "해 질 무렵 순례자들이 지팡이에 몸을 기댄 채 눈 속에서 나타났다.",
+     "그들은 열하루를 걸어왔다.",
+     "오도 수사는 등불을 들고 미소를 지으며 문을 열었다.",
+     "그들이 장화를 벗기도 전에 식탁에는 빵이 놓이고 불 위에는 수프가 끓었다."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "id": "gathering-greenery",
+   "image": "https://playepochs.com/tales/2026-12-23-gathering-greenery.webp",
+   "sha256": "c60cfa159d25274e198031a44787800c0b9356151c3ea599d4b0f5d767415bcb",
+   "size": 267434,
+   "thumb": "https://playepochs.com/tales/2026-12-23-gathering-greenery-thumb.webp",
+   "weather": "snow",
+   "title": {
+    "en": "Gathering Greenery",
+    "es": "En busca de ramas verdes",
+    "vi": "Hái cành lá xanh",
+    "ko": "푸른 가지 모으기"
+   },
+   "lines": {
+    "en": [
+     "Before the holy days, we went into the woods for greenery.",
+     "Holly with red berries, ivy from the old oaks, and fresh pine boughs.",
+     "Mira filled her basket and then her hood.",
+     "The sled came home so heavy that two of us had to pull it."
+    ],
+    "es": [
+     "Antes de los días sagrados, fuimos al bosque en busca de ramas verdes.",
+     "Acebo con bayas rojas, hiedra de los viejos robles y ramas frescas de pino.",
+     "Mira llenó su canasta y luego su capucha.",
+     "El trineo volvió a casa tan cargado que dos de nosotros tuvimos que tirar de él."
+    ],
+    "vi": [
+     "Trước những ngày lễ thánh, chúng ta vào rừng hái cành lá xanh.",
+     "Nào là cành ô rô trĩu quả đỏ, dây thường xuân từ những cây sồi già và cành thông tươi.",
+     "Mira hái đầy giỏ rồi chất thêm vào cả mũ trùm đầu.",
+     "Chiếc xe trượt tuyết chở về nặng đến nỗi hai người chúng ta phải cùng kéo."
+    ],
+    "ko": [
+     "성스러운 축일을 앞두고 우리는 푸른 가지를 구하러 숲으로 갔다.",
+     "붉은 열매가 달린 호랑가시나무와 오래된 참나무에서 자란 담쟁이, 싱싱한 소나무 가지를 모았다.",
+     "미라는 바구니를 채우고 나서 두건까지 채웠다.",
+     "돌아오는 썰매가 너무 무거워 우리 중 둘이 끌어야 했다."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "id": "christmas-eve-lanterns",
+   "image": "https://playepochs.com/tales/2026-12-24-christmas-eve-lanterns.webp",
+   "sha256": "4a5c01201b0c328974da0b5cf6cc462d7a0a8b944b5f1831703d831b499ffede",
+   "size": 239426,
+   "thumb": "https://playepochs.com/tales/2026-12-24-christmas-eve-lanterns-thumb.webp",
+   "weather": "snow",
+   "title": {
+    "en": "Christmas Eve",
+    "es": "Nochebuena",
+    "vi": "Đêm Giáng sinh",
+    "ko": "성탄절 전야"
+   },
+   "lines": {
+    "en": [
+     "On Christmas Eve we hung lanterns all around the fountain.",
+     "Every window in the square had a candle in it.",
+     "The choir sang under the falling snow, and the whole town sang with them.",
+     "When the church bell rang, the children ran home to wait for morning."
+    ],
+    "es": [
+     "En Nochebuena colgamos faroles alrededor de la fuente.",
+     "Cada ventana de la plaza tenía una vela.",
+     "El coro cantó bajo la nieve que caía y todo el pueblo cantó con ellos.",
+     "Cuando sonó la campana de la iglesia, los niños corrieron a casa a esperar la mañana."
+    ],
+    "vi": [
+     "Đêm Giáng sinh, chúng ta treo đèn lồng quanh đài phun nước.",
+     "Mỗi ô cửa sổ quanh quảng trường đều có một ngọn nến.",
+     "Dàn hợp xướng cất tiếng hát dưới làn tuyết rơi và cả thị trấn cùng hát theo.",
+     "Khi chuông nhà thờ ngân lên, lũ trẻ chạy về nhà chờ trời sáng."
+    ],
+    "ko": [
+     "성탄절 전야에 우리는 분수 둘레에 등불을 매달았다.",
+     "광장에 면한 모든 창문에는 촛불이 하나씩 놓였다.",
+     "합창단이 내리는 눈 아래서 노래하자 온 마을이 함께 불렀다.",
+     "교회 종이 울리자 아이들은 아침을 기다리려 집으로 달려갔다."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "id": "the-christmas-feast",
+   "image": "https://playepochs.com/tales/2026-12-25-the-christmas-feast.webp",
+   "sha256": "d013c44b9cb368df3426f799063c064b6503fd12ca684598ec60b50d5e9b74a2",
+   "size": 256750,
+   "thumb": "https://playepochs.com/tales/2026-12-25-the-christmas-feast-thumb.webp",
+   "weather": "glow",
+   "title": {
+    "en": "The Christmas Feast",
+    "es": "El banquete de Navidad",
+    "vi": "Bữa tiệc Giáng sinh",
+    "ko": "성탄절 잔치"
+   },
+   "lines": {
+    "en": [
+     "The guildhall had never been so full.",
+     "There was roast goose, apple pies and bread still warm from the oven.",
+     "The fiddler played until the dancers begged him to stop, and then he played some more.",
+     "We raised our cups to the year, and to the one coming."
+    ],
+    "es": [
+     "La casa del gremio nunca había estado tan llena.",
+     "Había ganso asado, pasteles de manzana y pan todavía caliente del horno.",
+     "El violinista tocó hasta que los bailarines le suplicaron que parara, y entonces tocó un rato más.",
+     "Alzamos nuestras copas por el año que terminaba y por el que venía."
+    ],
+    "vi": [
+     "Chưa bao giờ hội quán đông đến thế.",
+     "Có ngỗng quay, bánh táo và bánh mì còn ấm từ lò.",
+     "Người kéo vĩ cầm chơi đến khi những người nhảy múa van xin ông dừng lại, rồi ông lại chơi thêm.",
+     "Chúng ta nâng cốc mừng năm cũ và năm mới đang đến."
+    ],
+    "ko": [
+     "길드 회관이 그토록 사람들로 가득 찬 적은 없었다.",
+     "거위 구이와 사과 파이, 화덕에서 막 나와 아직 따뜻한 빵이 있었다.",
+     "바이올린 연주자는 춤추는 사람들이 그만해 달라고 빌 때까지 연주했고, 그러고도 더 연주했다.",
+     "우리는 지나가는 한 해와 다가오는 새해를 위해 잔을 들었다."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "id": "sledding-on-the-hill",
+   "image": "https://playepochs.com/tales/2026-12-26-sledding-on-the-hill.webp",
+   "sha256": "d2d86f300372f4177cd369ffd74af3cb64d7754c02104767eb4c01fe80a3fa7b",
+   "size": 213356,
+   "thumb": "https://playepochs.com/tales/2026-12-26-sledding-on-the-hill-thumb.webp",
+   "weather": "snow",
+   "title": {
+    "en": "The Sledding Hill",
+    "es": "La colina de los trineos",
+    "vi": "Đồi trượt tuyết",
+    "ko": "썰매 타는 언덕"
+   },
+   "lines": {
+    "en": [
+     "The day after the feast, nobody wanted to work.",
+     "The young ones dragged their sleds up Castle Hill.",
+     "Down they came, shouting, and more than one ended up nose-first in the snow.",
+     "The parents at the top pretended they were only watching."
+    ],
+    "es": [
+     "Al día siguiente del banquete, nadie quería trabajar.",
+     "Los más jóvenes arrastraron sus trineos hasta lo alto de la colina del Castillo.",
+     "Bajaron gritando y más de uno terminó con la nariz hundida en la nieve.",
+     "Los padres que estaban en la cima fingían que solo miraban."
+    ],
+    "vi": [
+     "Ngày sau bữa tiệc, chẳng ai muốn làm việc.",
+     "Đám trẻ kéo xe trượt tuyết lên đồi Lâu Đài.",
+     "Chúng reo hò lao xuống và có không ít đứa chúi mũi vào tuyết.",
+     "Các bậc cha mẹ trên đỉnh đồi giả vờ rằng mình chỉ đứng xem."
+    ],
+    "ko": [
+     "잔치 다음 날에는 아무도 일하고 싶어 하지 않았다.",
+     "아이들은 썰매를 끌고 성 언덕에 올랐다.",
+     "아이들은 소리를 지르며 내려왔고, 코부터 눈에 처박힌 아이도 여럿이었다.",
+     "언덕 위의 부모들은 그저 구경만 하는 척했다."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "id": "the-winter-tourney",
+   "image": "https://playepochs.com/tales/2026-12-27-the-winter-tourney.webp",
+   "sha256": "1a14007abc0e6f6b0d5ccd25d5018207daea6272b62dcfebe9b6585ca888c596",
+   "size": 186492,
+   "thumb": "https://playepochs.com/tales/2026-12-27-the-winter-tourney-thumb.webp",
+   "weather": "snow",
+   "title": {
+    "en": "The Winter Tourney",
+    "es": "El torneo de invierno",
+    "vi": "Giải đấu mùa đông",
+    "ko": "겨울 기사 시합"
+   },
+   "lines": {
+    "en": [
+     "The knights would not wait for spring.",
+     "Bright tents went up on the snowy field, and banners snapped in the wind.",
+     "Two riders thundered down the barrier, and a lance broke against a shield.",
+     "Both knights stayed in the saddle, and the crowd cheered for both."
+    ],
+    "es": [
+     "Los caballeros no quisieron esperar a la primavera.",
+     "Se alzaron tiendas de colores vivos en el campo nevado y los estandartes ondeaban con fuerza al viento.",
+     "Dos jinetes avanzaron a toda velocidad junto a la barrera y una lanza se rompió contra un escudo.",
+     "Ambos caballeros permanecieron en la silla y la multitud los aclamó a los dos."
+    ],
+    "vi": [
+     "Các hiệp sĩ không chịu đợi đến mùa xuân.",
+     "Những chiếc lều rực rỡ được dựng lên trên cánh đồng phủ tuyết và cờ phấp phới trong gió.",
+     "Hai kỵ sĩ phi ngựa rầm rập dọc hai bên hàng chắn và một cây thương gãy khi đập vào khiên.",
+     "Cả hai hiệp sĩ đều vẫn vững trên yên ngựa và đám đông reo hò cổ vũ cả hai."
+    ],
+    "ko": [
+     "기사들은 봄까지 기다리려 하지 않았다.",
+     "눈 덮인 들판에 화려한 천막들이 세워지고 깃발들이 바람에 펄럭였다.",
+     "두 기수가 울타리를 따라 우레처럼 달려왔고, 한 창이 방패에 부딪혀 부러졌다.",
+     "두 기사 모두 안장에서 떨어지지 않았고, 구경꾼들은 둘에게 모두 환호했다."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "id": "snow-at-the-university",
+   "image": "https://playepochs.com/tales/2026-12-28-snow-at-the-university.webp",
+   "sha256": "7cad1e83a06d692964dde9c984ea7f404b6b99dbe9dec526cf95f69af91afa77",
+   "size": 199448,
+   "thumb": "https://playepochs.com/tales/2026-12-28-snow-at-the-university-thumb.webp",
+   "weather": "snow",
+   "title": {
+    "en": "Snow at the University",
+    "es": "Nieve en la universidad",
+    "vi": "Tuyết ở trường đại học",
+    "ko": "대학에 내린 눈"
+   },
+   "lines": {
+    "en": [
+     "Master Anselm had planned a lecture on the stars.",
+     "His students had other plans.",
+     "By noon the college courtyard was a battlefield of snowballs.",
+     "The old master shook his head in the doorway, and he was smiling."
+    ],
+    "es": [
+     "El maestro Anselm había preparado una clase sobre las estrellas.",
+     "Sus estudiantes tenían otros planes.",
+     "Para el mediodía, el patio de la universidad era un campo de batalla de bolas de nieve.",
+     "El viejo maestro sacudió la cabeza desde la puerta, pero sonreía."
+    ],
+    "vi": [
+     "Thầy Anselm đã chuẩn bị một bài giảng về các vì sao.",
+     "Nhưng học trò của thầy lại có dự định khác.",
+     "Đến trưa, sân trường biến thành bãi chiến trường của những quả cầu tuyết.",
+     "Thầy giáo già lắc đầu nơi ngưỡng cửa, miệng mỉm cười."
+    ],
+    "ko": [
+     "안셀름 선생은 별에 관한 강의를 준비했다.",
+     "학생들에게는 다른 계획이 있었다.",
+     "정오가 되자 대학 안뜰은 눈싸움터가 되었다.",
+     "늙은 선생은 문간에서 고개를 저으며 미소를 지었다."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "id": "the-windmill-in-snow",
+   "image": "https://playepochs.com/tales/2026-12-29-the-windmill-in-snow.webp",
+   "sha256": "edc51d59f95a06f65e45c331d5cddd18323a33688f1fd331cce809a6f93884d8",
+   "size": 199698,
+   "thumb": "https://playepochs.com/tales/2026-12-29-the-windmill-in-snow-thumb.webp",
+   "weather": "snow",
+   "title": {
+    "en": "The Windmill in Snow",
+    "es": "El molino de viento bajo la nieve",
+    "vi": "Cối xay gió giữa tuyết",
+    "ko": "눈 속의 풍차"
+   },
+   "lines": {
+    "en": [
+     "A cold wind blew all day, and the miller was glad of it.",
+     "The sails turned without rest above the white fields.",
+     "By evening the cart was full of flour sacks.",
+     "There would be fresh bread in every house for the new year."
+    ],
+    "es": [
+     "Un viento frío sopló todo el día y el molinero se alegró de ello.",
+     "Las aspas giraban sin descanso sobre los campos blancos.",
+     "Al caer la tarde, el carro estaba lleno de sacos de harina.",
+     "Habría pan fresco en cada casa para el Año Nuevo."
+    ],
+    "vi": [
+     "Gió lạnh thổi suốt ngày và người thợ xay lấy làm mừng.",
+     "Những cánh quạt quay không ngừng trên cánh đồng trắng xóa.",
+     "Đến chiều, xe đã chất đầy những bao bột.",
+     "Năm mới này, nhà nào cũng sẽ có bánh mì mới ra lò."
+    ],
+    "ko": [
+     "하루 종일 찬 바람이 불었고, 방앗간 주인은 그 바람이 반가웠다.",
+     "하얀 들판 위로 풍차 날개가 쉬지 않고 돌았다.",
+     "저녁이 되자 수레는 밀가루 자루로 가득 찼다.",
+     "새해에는 집집마다 갓 구운 빵이 놓일 터였다."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "id": "the-wool-fair",
+   "image": "https://playepochs.com/tales/2026-12-30-the-wool-fair.webp",
+   "sha256": "3a3cd35f948e017877d0bf53408957a82623fe27a57bc009945f8d9a693e41d3",
+   "size": 245638,
+   "thumb": "https://playepochs.com/tales/2026-12-30-the-wool-fair-thumb.webp",
+   "weather": "snow",
+   "title": {
+    "en": "The Wool Fair",
+    "es": "La feria de la lana",
+    "vi": "Hội chợ len",
+    "ko": "양모 장터"
+   },
+   "lines": {
+    "en": [
+     "Merchants came from three towns for the winter wool fair.",
+     "Bales of wool stood in the square, and the dyers hung out red, blue and yellow cloth.",
+     "A weaver from the north held up a cloth so fine you could see the light through it.",
+     "By evening our wool was sold, and the town's purse was heavy."
+    ],
+    "es": [
+     "Llegaron comerciantes de tres pueblos para la feria de la lana de invierno.",
+     "Había fardos de lana en la plaza y los tintoreros colgaron telas rojas, azules y amarillas.",
+     "Un tejedor del norte levantó una tela tan fina que dejaba pasar la luz.",
+     "Al caer la tarde, habíamos vendido nuestra lana y la bolsa del pueblo pesaba mucho."
+    ],
+    "vi": [
+     "Thương nhân từ ba thị trấn đến dự hội chợ len mùa đông.",
+     "Những kiện len chất giữa quảng trường và thợ nhuộm treo vải đỏ, xanh và vàng lên.",
+     "Một người thợ dệt từ phương bắc giơ lên tấm vải mỏng đến mức có thể nhìn thấy ánh sáng xuyên qua.",
+     "Đến chiều, len của chúng ta đã bán hết và túi tiền của thị trấn căng đầy."
+    ],
+    "ko": [
+     "겨울 양모 장터를 찾아 세 마을에서 상인들이 왔다.",
+     "광장에는 양모 꾸러미들이 쌓였고, 염색공들은 빨강과 파랑, 노랑 천을 내걸었다.",
+     "북쪽에서 온 직조공이 빛이 비쳐 보일 만큼 고운 천을 들어 보였다.",
+     "저녁이 되자 우리의 양모는 모두 팔렸고, 마을의 돈주머니는 두둑해졌다."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "id": "new-years-bells",
+   "image": "https://playepochs.com/tales/2026-12-31-new-years-bells.webp",
+   "sha256": "5cdba85d11969fae5ecf9e0b171f29d35f80bf4807eb96956a880a43f14c33d6",
+   "size": 245644,
+   "thumb": "https://playepochs.com/tales/2026-12-31-new-years-bells-thumb.webp",
+   "weather": "glow",
+   "title": {
+    "en": "The New Year's Bells",
+    "es": "Las campanas de Año Nuevo",
+    "vi": "Tiếng chuông năm mới",
+    "ko": "새해의 종소리"
+   },
+   "lines": {
+    "en": [
+     "On the last night of the year, the whole town gathered before the cathedral.",
+     "We held up lanterns and waited in the snow.",
+     "At midnight the great bells rang out over the roofs.",
+     "Neighbours hugged, and a new year began."
+    ],
+    "es": [
+     "La última noche del año, todo el pueblo se reunió frente a la catedral.",
+     "Alzamos los faroles y esperamos bajo la nieve.",
+     "A medianoche, las grandes campanas resonaron por encima de los tejados.",
+     "Los vecinos se abrazaron y comenzó un nuevo año."
+    ],
+    "vi": [
+     "Đêm cuối cùng của năm, cả thị trấn tụ họp trước nhà thờ lớn.",
+     "Chúng ta giơ cao đèn lồng và chờ đợi giữa tuyết.",
+     "Đến nửa đêm, những quả chuông lớn ngân vang trên các mái nhà.",
+     "Hàng xóm ôm nhau và một năm mới bắt đầu."
+    ],
+    "ko": [
+     "한 해의 마지막 밤에 온 마을이 대성당 앞에 모였다.",
+     "우리는 등불을 높이 들고 눈 속에서 기다렸다.",
+     "자정이 되자 커다란 종들이 지붕 위로 울려 퍼졌다.",
+     "이웃들이 서로를 껴안았고, 새해가 시작되었다."
+    ]
+   }
+  }
+ ]
+}
