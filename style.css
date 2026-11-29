@@ -97,6 +97,7 @@ section { padding-top: var(--s24); }
 
 /* Screenshot rows */
 .shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--s4); }
+.shots.six { grid-template-columns: repeat(3, 1fr); }
 .shots figure, .scenes figure { margin: 0; }
 .shots img, .scenes img { width: 100%; border-radius: 12px; border: 1px solid var(--border); }
 figcaption { color: var(--text-2); font-size: var(--t-2); margin-top: var(--s2); }
@@ -171,7 +172,7 @@ figcaption { color: var(--text-2); font-size: var(--t-2); margin-top: var(--s2);
   .hero-art { margin-top: var(--s8); }
   section { padding-top: var(--s16); }
   .features { grid-template-columns: 1fr; gap: var(--s6); }
-  .shots { grid-template-columns: repeat(2, 1fr); }
+  .shots, .shots.six { grid-template-columns: repeat(2, 1fr); }
   .scenes { grid-template-columns: 1fr; }
   .band { padding: var(--s8) var(--s6); }
   .game-body { padding: var(--s6); }
