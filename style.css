@@ -75,6 +75,8 @@ a:hover { color: var(--accent-hover); }
 .btn:hover { background: var(--accent-hover); color: var(--accent-ink); }
 .btn.small { min-height: 44px; padding: 0 var(--s4); font-size: var(--t-2); }
 .btn svg { flex: none; }
+.btn.ghost { background: transparent; color: var(--text); border-color: var(--border-strong); }
+.btn.ghost:hover { background: var(--surface); color: var(--text); border-color: var(--accent); }
 
 /* Hero: one promise, one action. */
 .hero { padding: var(--s16) 0 0; }
