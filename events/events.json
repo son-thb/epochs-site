@@ -1,6 +1,6 @@
 {"packs": [
     {"id": "xmas-2026", "starts": "2026-12-12", "ends": "2027-01-06",
-     "url": "https://playepochs.com/events/xmas-2026.pck", "size": 6168156,
-     "sha256": "723a6bdd28c6c476e72784d92d0a873fd47a817132375c5db038b4bbdf04e6e8",
+     "url": "https://playepochs.com/events/xmas-2026.pck", "size": 16074760,
+     "sha256": "434ee015c891557fd99fc0b789590a1265eec0c10b58d39e154c92771fdca89e",
      "product": "skin_xmas", "minBuild": 13}
 ]}
